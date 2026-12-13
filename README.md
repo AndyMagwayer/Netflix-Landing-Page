@@ -1,5 +1,11 @@
 # Netflix-Landing-Page
 
+## Tabs work independently of remote artwork
+
+[index.js](index.js) toggles `tab-border` and `show` in the local page. The illustration files inside the content panes in [index.html](index.html) are remote image URLs, not local copies. If clicking a tab changes both the underline and pane but the picture is blank, inspect the image request rather than changing the tab handler.
+
+For a portfolio preview, check all three panes with network access, then repeat once offline to distinguish the interaction from the missing art.
+
 Deploying:https://netflix-magamed-landing-page.netlify.app/
 ![Netflix POst BAnner](https://github.com/AndyMagwayer/Netflix-Landing-Page/blob/main/yWPONg-1280.jpg)
 ## This project was done by Magamed and all copies should be asked by me.
