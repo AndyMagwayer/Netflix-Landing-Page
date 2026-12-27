@@ -29,3 +29,7 @@ Netflix была основана 29 августа 1997 года в Скотт�
 Весной 2017 года Netflix запустил программу по найму фрилансеров для перевода субтитров, с её помощью онлайн-кинотеатр намерен перевести свои сериалы на более чем 20 иностранных языков, в том числе русский[38]. Значительная часть библиотеки Netflix имеет субтитры на русском языке, часть контента также имеет озвучку[39]. К октябрю 2018 года клиентская база Netflix достигла 137 миллионов человек по всему миру, что подтверждает её статус крупнейшего в мире видеосервиса с онлайн-подпиской[40].
 
 6 марта 2019 года компания Netflix приобрела права на экранизацию романа Габриэля Гарсиа Маркеса «Сто лет одиночества». Произведение будет перенесено на экран впервые[41].
+
+## The icon classes require an external style dependency
+
+[index.html](index.html) uses `fas fa-check`, `fa-times`, `fa-door-open` and other Font Awesome classes, but its head loads only `main.css`. Inspect the plan table and tab row without a cached icon font; those empty icon elements may show no symbol. If wiring an icon dependency in a future revision, keep the plan availability information understandable even if icon artwork fails.
