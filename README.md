@@ -29,3 +29,7 @@ Netflix была основана 29 августа 1997 года в Скотт�
 Весной 2017 года Netflix запустил программу по найму фрилансеров для перевода субтитров, с её помощью онлайн-кинотеатр намерен перевести свои сериалы на более чем 20 иностранных языков, в том числе русский[38]. Значительная часть библиотеки Netflix имеет субтитры на русском языке, часть контента также имеет озвучку[39]. К октябрю 2018 года клиентская база Netflix достигла 137 миллионов человек по всему миру, что подтверждает её статус крупнейшего в мире видеосервиса с онлайн-подпиской[40].
 
 6 марта 2019 года компания Netflix приобрела права на экранизацию романа Габриэля Гарсиа Маркеса «Сто лет одиночества». Произведение будет перенесено на экран впервые[41].
+
+## Keep plan rows understandable without color
+
+The pricing table in [index.html](index.html) uses a blank first header cell above the feature-name column. When making the comparison reusable, label that column (for example, Feature), mark each feature name as a row header, and verify that the Basic/Standard/Premium headings remain associated with their values when navigating the table with assistive technology.
