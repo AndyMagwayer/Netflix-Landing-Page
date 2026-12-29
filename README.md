@@ -29,3 +29,7 @@ Netflix была основана 29 августа 1997 года в Скотт�
 Весной 2017 года Netflix запустил программу по найму фрилансеров для перевода субтитров, с её помощью онлайн-кинотеатр намерен перевести свои сериалы на более чем 20 иностранных языков, в том числе русский[38]. Значительная часть библиотеки Netflix имеет субтитры на русском языке, часть контента также имеет озвучку[39]. К октябрю 2018 года клиентская база Netflix достигла 137 миллионов человек по всему миру, что подтверждает её статус крупнейшего в мире видеосервиса с онлайн-подпиской[40].
 
 6 марта 2019 года компания Netflix приобрела права на экранизацию романа Габриэля Гарсиа Маркеса «Сто лет одиночества». Произведение будет перенесено на экран впервые[41].
+
+## Short-window hero layout
+
+[main.css](main.css) sets `.showcase` to 93vh (70vh below 960px) but gives `.showcase-content` a fixed 9rem top margin, only reduced at heights of 600px or less. For landscape or zoomed layouts, inspect whether the CTA overlaps the tab row just above and below that height breakpoint. Prefer a content-aware minimum height rather than assuming the hero text fits inside a fixed viewport fraction.
