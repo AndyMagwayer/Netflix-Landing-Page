@@ -29,3 +29,7 @@ Netflix была основана 29 августа 1997 года в Скотт�
 Весной 2017 года Netflix запустил программу по найму фрилансеров для перевода субтитров, с её помощью онлайн-кинотеатр намерен перевести свои сериалы на более чем 20 иностранных языков, в том числе русский[38]. Значительная часть библиотеки Netflix имеет субтитры на русском языке, часть контента также имеет озвучку[39]. К октябрю 2018 года клиентская база Netflix достигла 137 миллионов человек по всему миру, что подтверждает её статус крупнейшего в мире видеосервиса с онлайн-подпиской[40].
 
 6 марта 2019 года компания Netflix приобрела права на экранизацию романа Габриэля Гарсиа Маркеса «Сто лет одиночества». Произведение будет перенесено на экран впервые[41].
+
+## Keep a keyboard focus style on the action links
+
+[main.css](main.css) removes the outline from every `.btn`, including anchors in the header and content panels, and defines only a hover opacity change. For a keyboard-accessible preview, add a visible `:focus-visible` treatment independent of hover. Tab through the actual action links without activating external demo destinations.
