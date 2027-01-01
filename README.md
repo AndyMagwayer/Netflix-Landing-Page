@@ -29,3 +29,7 @@ Netflix была основана 29 августа 1997 года в Скотт�
 Весной 2017 года Netflix запустил программу по найму фрилансеров для перевода субтитров, с её помощью онлайн-кинотеатр намерен перевести свои сериалы на более чем 20 иностранных языков, в том числе русский[38]. Значительная часть библиотеки Netflix имеет субтитры на русском языке, часть контента также имеет озвучку[39]. К октябрю 2018 года клиентская база Netflix достигла 137 миллионов человек по всему миру, что подтверждает её статус крупнейшего в мире видеосервиса с онлайн-подпиской[40].
 
 6 марта 2019 года компания Netflix приобрела права на экранизацию романа Габриэля Гарсиа Маркеса «Сто лет одиночества». Произведение будет перенесено на экран впервые[41].
+
+## Keep the pricing table readable at narrow widths
+
+The third pane contains a four-column table. [main.css](main.css) gives its cells generous horizontal padding and the outer `.container` only 70% of viewport width with `overflow: hidden`. At a 320px viewport, check whether the last plan columns can be read; in a future revision, reserve an independent horizontal scrolling wrapper for the table rather than clipping column values.
